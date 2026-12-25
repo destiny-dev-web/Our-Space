@@ -1,0 +1,18 @@
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:16px}
+h1{margin:0;font-size:2rem;line-height:1.15}
+.hero{background:linear-gradient(145deg,#1c3590,#14286e 45%,#000);border:1px solid #24377f;border-radius:24px;padding:24px 20px}
+.card{background:#0a1230;border-radius:14px;padding:14px;margin:10px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+input,textarea,select,button{font:inherit;color:#fff;border:1px solid #24377f;border-radius:10px;background:#000;padding:10px 12px}
+input,textarea,select{width:100%;margin:5px 0}
+button{background:#14286e;font-weight:600;cursor:pointer}
+button.off{background:transparent}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+small{color:#b5bfe0;display:block}
+.done span{text-decoration:line-through;color:#b5bfe0}
+canvas,svg{display:block;width:100%;aspect-ratio:2;background:#000;border:1px dashed #24377f;border-radius:10px}
+canvas{touch-action:none}
+#msg{position:sticky;top:8px;background:#14286e;border-radius:10px;padding:10px;margin:0 0 8px}
+#msg:empty{display:none}
